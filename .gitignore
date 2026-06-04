@@ -38,3 +38,5 @@ config.json
 secrets.json
 credentials.json
 connection.txt
+# Large local dataset
+flight-delay-cancellation-prediction/flights.csv
