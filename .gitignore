@@ -1,0 +1,40 @@
+# Windows / Mac
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.bak
+*.log
+
+# Visual Studio / SQL Server
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# SQL Server backups
+*.bak
+*.trn
+
+# SSIS sensitive or generated files
+*.dtproj.user
+*.dtsx.tmp
+*.ispac
+*.params
+
+# Power BI temp/cache
+*.pbi/cache.abf
+*.pbi/localSettings.json
+
+# KNIME metadata/logs
+.metadata/
+*.log
+
+# Sensitive files
+.env
+config.json
+secrets.json
+credentials.json
+connection.txt
